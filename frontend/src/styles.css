@@ -1,0 +1,98 @@
+:root {
+  --sos-azul: #34425a;
+  --sos-azul-claro: #5a7fb0;
+  --sos-fundo: #eef0f3;
+  --sos-borda: #d5d9e0;
+}
+
+body {
+  background: var(--sos-fundo);
+  color: #2b3242;
+}
+
+.sos-navbar {
+  background: var(--sos-azul);
+}
+
+.sos-navbar .navbar-brand {
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.sos-navbar .nav-link {
+  color: #d6dbe4;
+}
+
+.sos-navbar .nav-link.active,
+.sos-navbar .nav-link:hover {
+  color: #ffffff;
+}
+
+.card {
+  border-color: var(--sos-borda);
+}
+
+.btn-sos {
+  background: var(--sos-azul);
+  border-color: var(--sos-azul);
+  color: #ffffff;
+}
+
+.btn-sos:hover,
+.btn-sos:focus {
+  background: #26324a;
+  border-color: #26324a;
+  color: #ffffff;
+}
+
+.btn-outline-sos {
+  border-color: var(--sos-azul);
+  color: var(--sos-azul);
+}
+
+.btn-outline-sos:hover {
+  background: var(--sos-azul);
+  color: #ffffff;
+}
+
+.tabela-clicavel tbody tr {
+  cursor: pointer;
+}
+
+.tabela-clicavel tbody tr.selecionada > td {
+  background: #e4ebf5;
+}
+
+.cartao-login {
+  max-width: 420px;
+}
+
+.foto-miniatura {
+  max-width: 260px;
+  max-height: 180px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid var(--sos-borda);
+}
+
+.indicador {
+  font-size: 1.9rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.cubo th,
+.cubo td {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.cubo th:first-child,
+.cubo td:first-child {
+  text-align: left;
+}
+
+.cubo .total {
+  font-weight: 700;
+  background: #f1f3f6;
+}
