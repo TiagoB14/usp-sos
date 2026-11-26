@@ -4,6 +4,7 @@ Plataforma colaborativa para reportar e gerenciar problemas de infraestrutura no
 (lâmpadas queimadas, vazamentos, mobiliário quebrado).
 
 Grupo: Miguel Fernandes, Otávio Antunes da Silva e Tiago Cormes Buccelli C. de Melo.
+
 Site publicado: https://usp-sos.onrender.com/
 
 | Parte | Tecnologia | Pasta |
